@@ -18,7 +18,7 @@ The quickest way to reach us is from the app: open **Profile › Support**.
 You can also block a player from the table lobby.
 
 If you can't open the app, email
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org?subject=SideDish%20support)
+[help@sidebit.eu](mailto:help@sidebit.eu?subject=SideDish%20support)
 with the subject **SideDish support**. Tell us your app version, your phone
 and Android version, and what happened. Don't send passwords, sign-in codes or
 other credentials.

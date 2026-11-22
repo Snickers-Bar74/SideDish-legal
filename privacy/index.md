@@ -5,8 +5,8 @@ title: SideDish privacy policy
 
 # Privacy Policy — SideDish
 
-**Last updated:** 2026-10-23
-**Contact:** jonathan@nullmening.org
+**Last updated:** 2026-11-22
+**Contact:** help@sidebit.eu
 
 This policy explains how SideDish handles data to run accounts, live table
 games, support, SideDish Pro, optional rewarded ads, and first-party product
@@ -18,7 +18,7 @@ analytics.
 
 Jonathan Berentsen, Åsgårdstrandsveien 372, 3179 Åsgårdstrand, Norway, is
 responsible for processing personal data in SideDish. Contact
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org) for privacy questions
+[help@sidebit.eu](mailto:help@sidebit.eu) for privacy questions
 or requests.
 
 ## Data we process
@@ -112,7 +112,7 @@ receive the rating or review you submit.
 You can update profile data, export account data, or delete your account in the
 app. If you cannot access the app, use the deletion request page below. You can
 also request access, correction, deletion, objection, or other privacy help at
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org). You may complain to
+[help@sidebit.eu](mailto:help@sidebit.eu). You may complain to
 your local data-protection authority; in Norway this is Datatilsynet.
 
 [Request account deletion](../delete-account/)

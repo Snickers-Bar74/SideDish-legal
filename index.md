@@ -12,4 +12,4 @@ Policies and support for the SideDish party-game app.
 - [Terms of service](terms/)
 - [Support](support/)
 
-Support and privacy questions: [jonathan@nullmening.org](mailto:jonathan@nullmening.org).
+Support and privacy questions: [help@sidebit.eu](mailto:help@sidebit.eu).

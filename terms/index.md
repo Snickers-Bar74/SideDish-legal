@@ -5,7 +5,7 @@ title: SideDish terms of service
 
 # Terms of Service — SideDish
 
-**Last updated:** 2026-10-23
+**Last updated:** 2026-11-22
 
 These Terms govern SideDish, a party-game app for people sharing a table.
 
@@ -13,7 +13,7 @@ These Terms govern SideDish, a party-game app for people sharing a table.
 
 SideDish is operated by Jonathan Berentsen, Åsgårdstrandsveien 372, 3179
 Åsgårdstrand, Norway. In these Terms, “we”, “us” and “SideDish” mean Jonathan
-Berentsen. Contact: [jonathan@nullmening.org](mailto:jonathan@nullmening.org).
+Berentsen. Contact: [help@sidebit.eu](mailto:help@sidebit.eu).
 
 ## Eligibility and accounts
 
@@ -73,6 +73,6 @@ prevention, payment disputes, or legal duties.
 
 These Terms are governed by Norwegian law. Nothing removes mandatory consumer
 rights under the law where you live. Questions:
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org).
+[help@sidebit.eu](mailto:help@sidebit.eu).
 
 [Privacy policy](../privacy/) · [Account deletion](../delete-account/) · [All legal pages](../)
