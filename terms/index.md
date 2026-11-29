@@ -13,7 +13,7 @@ These Terms govern SideDish, a party-game app for people sharing a table.
 
 SideDish is operated by Jonathan Berentsen, Åsgårdstrandsveien 372, 3179
 Åsgårdstrand, Norway. In these Terms, “we”, “us” and “SideDish” mean Jonathan
-Berentsen. Contact: [help@sidebit.eu](mailto:help@sidebit.eu).
+Berentsen. Contact: [help@sidebit.no](mailto:help@sidebit.no).
 
 ## Eligibility and accounts
 
@@ -73,6 +73,6 @@ prevention, payment disputes, or legal duties.
 
 These Terms are governed by Norwegian law. Nothing removes mandatory consumer
 rights under the law where you live. Questions:
-[help@sidebit.eu](mailto:help@sidebit.eu).
+[help@sidebit.no](mailto:help@sidebit.no).
 
 [Privacy policy](../privacy/) · [Account deletion](../delete-account/) · [All legal pages](../)

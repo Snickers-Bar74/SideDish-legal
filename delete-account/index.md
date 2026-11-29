@@ -19,13 +19,13 @@ Send an email from the address on your SideDish account. Include the account
 email and confirm that you understand the request is permanent. We use your
 message only to verify ownership and process deletion.
 
-[Email deletion request](mailto:help@sidebit.eu?subject=SideDish%20account%20deletion%20request&body=Please%20delete%20my%20SideDish%20account%20and%20associated%20personal%20data.%0A%0AAccount%20email%3A%20%0A%0AI%20understand%20this%20request%20is%20permanent.)
+[Email deletion request](mailto:help@sidebit.no?subject=SideDish%20account%20deletion%20request&body=Please%20delete%20my%20SideDish%20account%20and%20associated%20personal%20data.%0A%0AAccount%20email%3A%20%0A%0AI%20understand%20this%20request%20is%20permanent.)
 
 ## Guest accounts without an email
 
 Guest accounts have no account email. If you still have the original session,
 use **Profile → Delete account** in the app. If you have lost access,
-[email a guest-account deletion request](mailto:help@sidebit.eu?subject=SideDish%20guest%20account%20deletion)
+[email a guest-account deletion request](mailto:help@sidebit.no?subject=SideDish%20guest%20account%20deletion)
 from an address where you can receive replies. Say that you used a guest account
 and include any account reference you already have, your profile name, and a
 table code with approximate dates to help us locate it. We still need to verify
